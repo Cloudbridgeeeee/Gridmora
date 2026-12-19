@@ -1,4 +1,4 @@
-# Gridmora — proposed AWS architecture
+# Gridmora: proposed AWS architecture
 
 Gridmora is designed on AWS to ingest high-frequency meter data, run time-series models at network scale and keep each operator's network data private.
 
@@ -59,20 +59,20 @@ Drafts plain-language performance summaries for managers and agencies from confi
 
 ## Principles
 
-- **Network data stays private** — Each operator's data is isolated in its chosen AWS region.
-- **Outcomes train the model** — What crews find on site improves the next ranking.
-- **Built for data gaps** — Confidence drops visibly when readings are missing.
+- **Network data stays private**. Each operator's data is isolated in its chosen AWS region.
+- **Outcomes train the model**. What crews find on site improves the next ranking.
+- **Built for data gaps**. Confidence drops visibly when readings are missing.
 
 ## Safeguards
 
-- **Engineers decide** — Gridmora ranks priorities. Engineers decide where crews go and what action is taken.
-- **Anomalies are not proof** — An abnormal pattern can have many causes. Gridmora never labels a customer as stealing power.
-- **Evidence attached** — Each priority shows the readings and comparisons behind it.
-- **Secure by design** — Device authentication, encryption and role-based access throughout.
+- **Engineers decide**. Gridmora ranks priorities. Engineers decide where crews go and what action is taken.
+- **Anomalies are not proof**. An abnormal pattern can have many causes. Gridmora never labels a customer as stealing power.
+- **Evidence attached**. Each priority shows the readings and comparisons behind it.
+- **Secure by design**. Device authentication, encryption and role-based access throughout.
 
 ## MVP scope
 
-We start with a handful of feeders or mini-grid sites. Gridmora joins their meter, feeder and outage data, ranks inspection priorities, and your engineers record what crews find — so we can measure hit rate against your current approach.
+We start with a handful of feeders or mini-grid sites. Gridmora joins their meter, feeder and outage data, ranks inspection priorities, and your engineers record what crews find, so we can measure hit rate against your current approach.
 
 - Meter, feeder and outage data import
 - Energy balance by transformer
