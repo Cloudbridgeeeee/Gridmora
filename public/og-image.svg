@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
-  <rect width="1200" height="630" fill="#f3f4ef"/>
-  <rect x="770" y="0" width="430" height="630" fill="#1c3d32"/>
-  <g transform="translate(80 78) scale(0.9)"><circle cx="32" cy="32" r="28" fill="#1c3d32" /><path d="M35 10L18 36h13l-3 18 17-26H32z" fill="#f7d046" /></g>
-  <text x="152" y="122" font-family="Onest, Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="600" fill="#0d1715" letter-spacing="-1">Gridmora</text>
-  <text x="80" y="300" font-family="Onest, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#0d1715" letter-spacing="-2">Find the network</text>
-  <text x="80" y="376" font-family="Onest, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#0d1715" letter-spacing="-2">problems that deserve</text>
-  <text x="80" y="452" font-family="Onest, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#0d1715" letter-spacing="-2">the next field visit.</text>
-  <rect x="80" y="498" width="160" height="6" rx="3" fill="#f7d046"/>
-  <g transform="translate(820 150) scale(3.2)"><circle cx="32" cy="32" r="28" fill="#f7d046" /><path d="M35 10L18 36h13l-3 18 17-26H32z" fill="#f3f4ef" /></g>
-  <text x="820" y="420" font-family="Onest, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f3f4ef" fill-opacity=".85">Turn meter data into</text>
-  <text x="820" y="454" font-family="Onest, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f3f4ef" fill-opacity=".85">maintenance</text>
-  <text x="820" y="488" font-family="Onest, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f3f4ef" fill-opacity=".85">priorities.</text>
+  <rect width="1200" height="630" fill="#0b1414"/>
+  <rect x="770" y="0" width="430" height="630" fill="#f7d046"/>
+  <g transform="translate(80 78) scale(0.9)"><circle cx="32" cy="32" r="28" fill="#f7d046" /><path d="M35 10L18 36h13l-3 18 17-26H32z" fill="#fae28c" /></g>
+  <text x="152" y="122" font-family="Onest, Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="600" fill="#fefcf2" letter-spacing="-1">Gridmora</text>
+  <text x="80" y="300" font-family="Onest, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#fefcf2" letter-spacing="-2">Find the network</text>
+  <text x="80" y="376" font-family="Onest, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#fefcf2" letter-spacing="-2">problems that deserve</text>
+  <text x="80" y="452" font-family="Onest, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#fefcf2" letter-spacing="-2">the next field visit.</text>
+  <rect x="80" y="498" width="160" height="6" rx="3" fill="#fae28c"/>
+  <g transform="translate(820 150) scale(3.2)"><circle cx="32" cy="32" r="28" fill="#fae28c" /><path d="M35 10L18 36h13l-3 18 17-26H32z" fill="#0b1414" /></g>
+  <text x="820" y="420" font-family="Onest, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#0b1414" fill-opacity=".85">Turn meter data into</text>
+  <text x="820" y="454" font-family="Onest, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#0b1414" fill-opacity=".85">maintenance</text>
+  <text x="820" y="488" font-family="Onest, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#0b1414" fill-opacity=".85">priorities.</text>
 </svg>

@@ -4,8 +4,8 @@
   "description": "AI network analytics for electricity operators that reads meter readings, feeder balances, transformer loading and outage records to rank where field inspections and maintenance should happen next.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f3f4ef",
-  "theme_color": "#f3f4ef",
+  "background_color": "#0b1414",
+  "theme_color": "#0b1414",
   "icons": [
     {
       "src": "/favicon.svg",

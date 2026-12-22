@@ -5,22 +5,22 @@
   --font-sans: "Onest", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
 
-  --color-canvas: #f3f4ef;
-  --color-surface: #fafbf9;
-  --color-raised: #e3e5e0;
-  --color-ink: #0d1715;
-  --color-soft: #4d5552;
-  --color-faint: #8c918d;
-  --color-line: #0d1715;
-  --color-accent: #1c3d32;
-  --color-accent2: #f7d046;
-  --color-accent3: #f4e8b6;
-  --color-mint: #d7dcd6;
-  --color-deep: #142c24;
-  --color-on-accent: #f3f4ef;
-  --color-good: #2f7d5b;
-  --color-warn: #c98a1e;
-  --color-bad: #c2412d;
+  --color-canvas: #0b1414;
+  --color-surface: #172020;
+  --color-raised: #212929;
+  --color-ink: #fefcf2;
+  --color-soft: #b5b6af;
+  --color-faint: #7d817c;
+  --color-line: #ffffff;
+  --color-accent: #f7d046;
+  --color-accent2: #fae28c;
+  --color-accent3: #524c23;
+  --color-mint: #272b1a;
+  --color-deep: #070c0c;
+  --color-on-accent: #0b1414;
+  --color-good: #3fcf8e;
+  --color-warn: #f2b445;
+  --color-bad: #ff6b6b;
 
   --radius-card: 22px;
   --radius-ctl: 12px;
@@ -28,7 +28,7 @@
 }
 
 :root {
-  color-scheme: light;
+  color-scheme: dark;
   --display-weight: 650;
   --display-tracking: -0.035em;
 }
